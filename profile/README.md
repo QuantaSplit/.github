@@ -4,7 +4,7 @@
 
 QuantaSplit connects an AI agent's service request to a policy-checked on-chain payment. Owners set spending limits and vendor permissions; service providers define recipient splits; the gateway verifies settlement before returning the paid response.
 
-> **Project status:** MVP for Stellar Testnet. The source repositories are private to the QuantaSplit organization. The system has not been independently audited and is not intended for mainnet funds or production custody.
+> **Project status:** open-source MVP for Stellar Testnet. The system has not been independently audited and is not intended for mainnet funds or production custody.
 
 ## How It Works
 
@@ -32,7 +32,7 @@ sequenceDiagram
 | [quantasplit-backend](https://github.com/QuantaSplit/quantasplit-backend) | Express HTTP 402 gateway and Soroban transaction verifier |
 | [quantasplit-contract](https://github.com/QuantaSplit/quantasplit-contract) | Soroban policies, owner-scoped token vaults, and atomic splits |
 
-Repository access currently requires membership in the QuantaSplit organization.
+All three implementation repositories are public. Contributions and issue reports are welcome; review the repository-specific contribution and security policies before submitting.
 
 ## MVP Scope
 
